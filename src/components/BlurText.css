@@ -1,0 +1,9 @@
+.blur-text-container {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.blur-text-char {
+  display: inline-block;
+  transition: filter 0.3s ease;
+}
